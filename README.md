@@ -41,6 +41,7 @@
 
 | 项目 | 简介 | 标签 |
 | :--- | :--- | :--- |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 通过 CLI 或 MCP 组织素材剪辑、字幕与程序化动效，保留可编辑的本地时间轴。 | `Programmatic` `MCP` |
 <!-- 示例：| [owner/repo](https://github.com/owner/repo) | 一句话说明核心功能 | `Programmatic` | -->
 
 ## AI 视频生成与数字人
